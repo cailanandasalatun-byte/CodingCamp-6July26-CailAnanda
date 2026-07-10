@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Expense &amp; Budget Visualizer — Tests</title>
+  <style>
+    body {
+      font-family: monospace;
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      background: #f8f9fa;
+      color: #212529;
+    }
+    h1 { font-size: 1.4rem; margin-bottom: 1.5rem; }
+
+    .test-summary {
+      font-weight: bold;
+      font-size: 1.1rem;
+      padding: 0.5rem 0.75rem;
+      border-radius: 4px;
+      margin-bottom: 1rem;
+    }
+    .test-all-pass    { background: #d4edda; color: #155724; }
+    .test-has-failures { background: #f8d7da; color: #721c24; }
+
+    .test-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .test-list li {
+      padding: 0.3rem 0.5rem;
+      border-bottom: 1px solid #dee2e6;
+      font-size: 0.9rem;
+    }
+    .test-pass { color: #155724; }
+    .test-fail { color: #721c24; }
+
+    .test-error {
+      margin: 0.25rem 0 0 1.5rem;
+      font-size: 0.8rem;
+      white-space: pre-wrap;
+      word-break: break-word;
+      background: #fff3cd;
+      padding: 0.25rem 0.5rem;
+      border-radius: 3px;
+    }
+
+    #results { margin-top: 1rem; }
+  </style>
+</head>
+<body>
+  <h1>Test Results</h1>
+  <div id="results">Running tests…</div>
+
+  <!-- Application under test (provides App.* globals) -->
+  <script src="../js/app.js"></script>
+
+  <!-- Test framework (provides describe, it, assert, runTests) -->
+  <script src="test.js"></script>
+
+  <!-- Test suites (added in tasks 11.2, 11.3, 11.4) -->
+  <!-- <script src="validator.test.js"></script> -->
+  <!-- <script src="state.test.js"></script>     -->
+  <!-- <script src="storage.test.js"></script>   -->
+
+  <!-- Run after all test suites have been loaded -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      runTests();
+    });
+  </script>
+</body>
+</html>
